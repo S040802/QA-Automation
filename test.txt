@@ -1,3 +1,2 @@
 iam a master
-login
-payment
+GSIT
