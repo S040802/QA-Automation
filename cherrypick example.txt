@@ -1,0 +1,16 @@
+master   signup+login+forget pass....
+	comment +like btn+emoji.....
+	header+footer+navbar.....
+
+
+
+FRIDAY
+
+git cherry-pick #signup
+git Cherry-pick #comment
+git cherry-pick #header
+
+
+
+
+
